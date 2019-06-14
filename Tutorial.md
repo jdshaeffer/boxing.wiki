@@ -28,6 +28,6 @@ Step back and take a couple deep breaths to regenerate stamina. +2 stamina every
 
 ### Enemy Turn:
 
-Each opponent has different moves. Be sure to examine them to find out how to defend against their various attacks, which the enemy chooses based on rng. If you take too long or type in the wrong command, they will hit you and deal damage equivalent in a rng range starting from their base attack power (which is the same regardless of which attack they choose) to the enemy's level.
+Each opponent has different moves. Be sure to examine them to find out how to defend against their various attacks, which the enemy chooses based on rng. If you take too long or type in the wrong command, they will hit you and deal damage equivalent in a rng range starting from their base attack power (which is the same regardless of which attack they choose) to the enemy's level. He will also block your attacks occasionally, so be aware if you're being too predictable. They'll get ya.
 
-## Be nimble. Be swift. Jump over them candlesticks. Good luck. 
+## Good luck. 
